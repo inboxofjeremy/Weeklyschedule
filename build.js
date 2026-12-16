@@ -632,7 +632,7 @@ async function build() {
       const data = await fetchJSON(url, 6000);
 
       if (data?.results) {
-        totalPages = Math.min(data.total_pages || 1, 10);
+        totalPages = Math.min(data.total_pages || 1, 50);
 
         for (const show of data.results) {
           discoveredIds.add(show.id);
