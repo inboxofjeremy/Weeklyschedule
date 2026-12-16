@@ -20,7 +20,7 @@ const CATALOG_DIR = path.join(__dirname, "catalog", "series");
 const META_DIR = path.join(__dirname, "meta", "series");
 const TVMAZE_BASE = "https://api.tvmaze.com";
 
-const LOOKAHEAD_DAYS = 3;
+const LOOKAHEAD_DAYS = 1;
 const RETENTION_DAYS_BACK = 9;
 const TVMAZE_CONCURRENCY = 4;
 const TVMAZE_DELAY_MS = 120;
